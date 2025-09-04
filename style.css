@@ -1,0 +1,193 @@
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 1440px;
+  margin: auto;
+  color: #16133D;
+}
+
+.container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 100px;
+  padding-bottom: 100px;
+
+}
+
+header {
+
+  width: 1440px;
+  display: flex;
+  height: 80px;
+  padding-top: 23px;
+  padding-bottom: 23px;
+  gap: 13px;
+  border-bottom: 1px solid rgb(226, 225, 225);
+
+}
+
+span {
+  padding-top: 0px;
+  font-family: Roboto, sans-serif;
+  font-size: 16px;
+  font-weight: regular;
+}
+
+
+ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  list-style: none;
+  height: 340px;
+  gap: 10px;
+
+  li {
+
+
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(238, 235, 235);
+    border-radius: 8px;
+    padding: 40px;
+
+
+    .image-cont {
+      position: relative;
+      width: 40px;
+      height: 40px;
+
+      margin: 0;
+
+    }
+
+    .image-cont img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+
+    }
+
+    img {
+      border: 1px solid #1565D810;
+      border-radius: 16px;
+      padding: 14px;
+    }
+
+    .hover-image {
+      display: none;
+    }
+
+    :hover .default-image {
+      display: none;
+    }
+
+    :hover .hover-image {
+      display: block;
+    }
+
+  }
+}
+
+li:hover {
+  border-color: #52C29D;
+
+}
+
+a {
+  padding-top: 15px;
+  font-family: Roboto, sans-serif;
+  font-weight: SemiBold;
+  color: #3DB370;
+  text-decoration: none;
+}
+
+a:hover {
+  font-weight: bold;
+}
+
+p {
+  padding-bottom: 15px;
+  font-family: Roboto, sans-serif;
+  font-size: 16px;
+}
+
+footer {
+  width: 1440px;
+  background-color: rgb(26, 26, 93);
+  color: white;
+  margin: auto;
+
+}
+
+p,
+h1,
+h2,
+h3 {
+  margin: auto;
+}
+
+h1 {
+  font-family: Quicksand, sans-serif;
+  font-weight: Medium;
+  font-size: 35px;
+
+}
+
+h2 {
+  padding-bottom: 40px;
+  padding-top: 15px;
+
+  font-family: Nunito Sans, sans-serif;
+  font-weight: SemiBold;
+  font-size: 40px;
+}
+
+h3 {
+  margin-top: 54px;
+  padding-bottom: 15px;
+  font-family: Roboto, sans-serif;
+  font-weight: regular;
+  font-size: 24px;
+}
+
+.logo {
+  display: flex;
+  width: 200px;
+  padding-top: 40px;
+
+}
+
+.logo img {
+  margin-top: 6px;
+}
+
+.icons,
+.logo {
+  padding-left: 135px;
+}
+
+.icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icons img {
+  background-color: white;
+  width: 38px;
+  height: 38px;
+  border-radius: 5px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+
+}
+
+.icons img:hover {
+  background-color: rgb(116, 116, 243);
+
+}
